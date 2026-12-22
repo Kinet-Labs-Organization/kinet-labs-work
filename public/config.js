@@ -1,0 +1,24 @@
+// KINET LABS SITE SETTINGS
+// Edit a value between the quotes, save, and upload this one file. Every page updates.
+window.SITE = {
+  email: "kinetlabs@gmail.com",
+  phone: "+91 6290061251",
+  address: "Kinet Labs Work Building, Plot No. 141/1, Ramkrishna Road, North 24 Parganas, Dum Dum, Kolkata, 700 079, West Bengal, India",
+  courtCity: "Kolkata, West Bengal",    // courts named in the Terms
+  facebook: "https://www.facebook.com/kinetlabswork/",
+  instagram: "https://www.instagram.com/kinetlabswork/?hl=en",
+
+  grievanceOfficer: "Suman Mandal",     // shown in the Privacy policy
+  officeDays: "Monday to Saturday",
+  officeOpen: "10:00",                  // India time, 24-hour. UK and US times are worked out from these
+  officeClose: "20:00",
+
+  projectPrice: "499",                     // USD, number only. Empty shows "Custom quote"
+  carePlanPrice: "299",                 // USD per month
+  hourlyPrice: "6",                     // USD per hour
+
+  nudgeBeatTagline: "Nudge Beat turns the TV screen into a prompt viewers can act on.",
+  nudgeBeatAbout: "Creators add a QR code to their video, and viewers scan it to subscribe, like or comment in a few taps. It sits in the creator's video and shows what works.",
+  nudgeBeatPlatforms: "Web (iOS and Android coming soon)",
+  nudgeBeatUrl: ""                      // link to the web app. Empty hides the "Open Nudge Beat" button
+};

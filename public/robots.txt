@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kinetlabswork.com/sitemap.xml
