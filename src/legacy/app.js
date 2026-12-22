@@ -46,7 +46,7 @@ document.querySelectorAll("[data-nburl]").forEach(a => { if (SITE.nudgeBeatUrl) 
 const org = document.createElement("script");
 org.type = "application/ld+json";
 org.textContent = JSON.stringify({"@context": "https://schema.org", "@type": "Organization", name: "Kinet Labs", legalName: "Kinet Labs Work", url: "https://kinetlabswork.com/",
-  email: SITE.email, telephone: SITE.phone, address: document.querySelector("form[data-contact]") ? SITE.address : undefined, sameAs: [SITE.facebook, SITE.instagram].filter(Boolean)});
+  email: SITE.email, telephone: SITE.phone, address: document.querySelector("form[data-contact]") ? SITE.address : undefined, sameAs: [SITE.facebook, SITE.instagram, SITE.linkedin].filter(Boolean)});
 document.head.append(org);
 
 // phones show the Products submenu open, so Nudge Beat is one tap away

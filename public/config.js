@@ -1,12 +1,13 @@
 // KINET LABS SITE SETTINGS
 // Edit a value between the quotes, save, and upload this one file. Every page updates.
 window.SITE = {
-  email: "kinetlabs@gmail.com",
+  email: "team@kinetlabswork.com",
   phone: "+91 6290061251",
   address: "Kinet Labs Work Building, Plot No. 141/1, Ramkrishna Road, North 24 Parganas, Dum Dum, Kolkata, 700 079, West Bengal, India",
   courtCity: "Kolkata, West Bengal",    // courts named in the Terms
   facebook: "https://www.facebook.com/kinetlabswork/",
   instagram: "https://www.instagram.com/kinetlabswork/?hl=en",
+  linkedin: "https://www.linkedin.com/company/kinet-labs-works",
 
   grievanceOfficer: "Suman Mandal",     // shown in the Privacy policy
   officeDays: "Monday to Saturday",

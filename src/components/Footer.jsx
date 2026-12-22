@@ -7,12 +7,13 @@ export default function Footer() {
           <div>
             <img src="/assets/logo-white.png" alt="Kinet Labs" width="512" height="253" />
             <p>
-              <a data-cfg-href="email" href="mailto:kinetlabs@gmail.com"><span data-cfg="email">kinetlabs@gmail.com</span></a><br />
+              <a data-cfg-href="email" href="mailto:team@kinetlabswork.com"><span data-cfg="email">team@kinetlabswork.com</span></a><br />
               <a data-cfg-href="phone" href="tel:+916290061251"><span data-cfg="phone">+91 6290061251</span></a>
             </p>
             <div className="social">
               <a data-cfg-href="instagram" href="https://www.instagram.com/kinetlabswork/?hl=en" target="_blank" rel="noopener">Instagram</a>
               <a data-cfg-href="facebook" href="https://www.facebook.com/kinetlabswork/" target="_blank" rel="noopener">Facebook</a>
+              <a data-cfg-href="linkedin" href="https://www.linkedin.com/company/kinet-labs-works" target="_blank" rel="noopener">LinkedIn</a>
             </div>
           </div>
           <div><h2>Company</h2><ul>
