@@ -33,7 +33,8 @@
     cv.addEventListener("pointerleave", () => f.mx = f.my = -1e4);
     return f;
   });
-  const colors = ["#FFFFFF", "#FF9933", "#2EE06B"];
+  // dot colours for the K: [top arm, upright, bottom leg]. Set them in public/config.js (kColors)
+  const colors = Array.from({length: 3}, (_, i) => (window.SITE && SITE.kColors || [])[i] || ["#FFFFFF", "#C6B5FF", "#D2FF4A"][i]);
   function particles(f, t) {
     const {cv, ctx} = f, w = cv.clientWidth, h = cv.clientHeight, r = cv.getBoundingClientRect();
     if (!w || r.bottom < 0 || r.top > innerHeight) return;
