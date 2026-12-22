@@ -3,7 +3,7 @@ import {pages} from "./pages/index.js";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 
-const SITE_URL = "https://kinetlabswork.com";
+export const SITE_URL = "https://kinetlabswork.com";
 
 // "/services", "/services/" and the old "/services.html" all open the Services page
 const here = () => {
@@ -18,8 +18,9 @@ function put(tag, attrs, value) {
   el.setAttribute(tag === "link" ? "href" : "content", value);
 }
 
-export default function App() {
-  const path = here() || "/";
+// The build passes the path in when it writes each page to HTML; the browser reads it from the address.
+export default function App({path: given}) {
+  const path = given || here() || "/";
   const page = pages[path] || pages["/404"];
   const known = Boolean(pages[path]);
 

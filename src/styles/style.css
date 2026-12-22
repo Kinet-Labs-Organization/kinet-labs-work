@@ -1,6 +1,6 @@
 /* Layout: full-bleed colour blocks; giant type; particle K hero, stacking service cards, sideways sector rail */
-@font-face{font-family:'Figtree';src:url(figtree-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:swap}
-@font-face{font-family:'Brico';src:url(bricolage-grotesque-latin-standard-normal.woff2) format('woff2');font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:'Figtree';src:url(./fonts/figtree-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:'Brico';src:url(./fonts/bricolage-grotesque-latin-standard-normal.woff2) format('woff2');font-weight:200 800;font-stretch:75% 100%;font-display:swap}
 :root{color-scheme:light;--ink:#0F1433;--paper:#F3F4FB;--white:#fff;--blue:#3341F0;--lime:#D2FF4A;--coral:#FF7050;--lilac:#C6B5FF;--sun:#FFC130;--muted:#4C5478;
 --display:'Brico',system-ui,sans-serif;--body:'Figtree',system-ui,sans-serif;--r:clamp(22px,3vw,36px)}
 *{box-sizing:border-box}[hidden]{display:none!important}

@@ -88,10 +88,3 @@ document.addEventListener("submit", async e => {
   location.href = `mailto:${EMAIL}?subject=${encodeURIComponent("Enquiry: " + d.topic)}&body=${encodeURIComponent(text)}`;
 });
 
-// keep a half-written message if the page reloads
-const form = document.querySelector("form[data-contact]");
-if (form && window.claude?.hot) {
-  window.claude.hot.snapshot?.(() => Object.fromEntries(new FormData(form)));
-  const put = d => d && Object.entries(d).forEach(([k, v]) => form.elements[k] && v && (form.elements[k].value = v));
-  window.claude.hot.ready ? window.claude.hot.ready(put) : put(window.claude.hot.data);
-}

@@ -22,7 +22,7 @@ Put the web app link in `nudgeBeatUrl` to show an "Open Nudge Beat" button.
 ## Change wording
 
 Each page's text is in `src/pages/<name>.html`. The menu is `src/components/Header.jsx`
-and the footer is `src/components/Footer.jsx`. Colours and layout are in `public/assets/style.css`.
+and the footer is `src/components/Footer.jsx`. Colours and layout are in `src/styles/style.css`.
 
 ## Run it on your computer
 
@@ -30,3 +30,10 @@ and the footer is `src/components/Footer.jsx`. Colours and layout are in `public
     npm run dev
 
 Before you launch, read the notes in the chat about the legal pages: they are drafts for your lawyer to check.
+
+## How the build works
+
+`npm run build` writes every page in `src/pages/index.js` to its own HTML file in `dist/` (for example
+`dist/about.html`), with its own title, description and canonical link, and creates `dist/sitemap.xml`.
+To add a page, add it to `src/pages/index.js`; it appears in the sitemap automatically.
+Security headers and caching are set in `vercel.json`.
