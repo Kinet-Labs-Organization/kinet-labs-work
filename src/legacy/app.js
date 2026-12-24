@@ -23,6 +23,13 @@ document.querySelectorAll("[data-price]").forEach(e => {
 });
 document.querySelectorAll("[data-nburl]").forEach(a => { if (SITE.nudgeBeatUrl) a.href = SITE.nudgeBeatUrl; else a.hidden = true; });
 
+// links to other websites always open in a new tab (email and phone links are left alone)
+document.querySelectorAll("a[href]").forEach(a => {
+  if (!/^https?:$/.test(a.protocol) || a.host === location.host) return;
+  a.target = "_blank";
+  if (!/\bnoopener\b/.test(a.rel)) a.rel = (a.rel + " noopener").trim();
+});
+
 // office hours in other time zones, following daylight saving changes (India has none)
 (() => {
   if (!SITE.officeOpen || !SITE.officeClose) return;
