@@ -13,7 +13,7 @@ export default function Footer() {
             <div className="social">
               <a data-cfg-href="instagram" href="https://www.instagram.com/kinetlabswork/?hl=en" target="_blank" rel="noopener">Instagram</a>
               <a data-cfg-href="facebook" href="https://www.facebook.com/kinetlabswork/" target="_blank" rel="noopener">Facebook</a>
-              <a data-cfg-href="linkedin" href="https://www.linkedin.com/company/kinet-labs-works" target="_blank" rel="noopener">LinkedIn</a>
+              <a data-cfg-href="linkedin" href="https://www.linkedin.com/company/kinet-labs-work" target="_blank" rel="noopener">LinkedIn</a>
             </div>
           </div>
           <div><h2>Company</h2><ul>

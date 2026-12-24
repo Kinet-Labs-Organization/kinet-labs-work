@@ -7,7 +7,7 @@ window.SITE = {
   courtCity: "Kolkata, West Bengal",    // courts named in the Terms
   facebook: "https://www.facebook.com/kinetlabswork/",
   instagram: "https://www.instagram.com/kinetlabswork/?hl=en",
-  linkedin: "https://www.linkedin.com/company/kinet-labs-works",
+  linkedin: "https://www.linkedin.com/company/kinet-labs-work",
 
   grievanceOfficer: "Suman Mandal",     // shown in the Privacy policy
   officeDays: "Monday to Saturday",
