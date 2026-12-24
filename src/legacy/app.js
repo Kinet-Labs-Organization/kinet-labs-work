@@ -21,7 +21,7 @@ document.querySelectorAll("[data-price]").forEach(e => {
   const v = SITE[e.dataset.price];
   e.textContent = v ? e.dataset.tpl.replace("{}", v) : "Custom quote";
 });
-document.querySelectorAll("[data-nburl]").forEach(a => { if (SITE.nudgeBeatUrl) { a.href = SITE.nudgeBeatUrl; a.hidden = false; } });
+document.querySelectorAll("[data-nburl]").forEach(a => { if (SITE.nudgeBeatUrl) a.href = SITE.nudgeBeatUrl; else a.hidden = true; });
 
 // office hours in other time zones, following daylight saving changes (India has none)
 (() => {
@@ -45,9 +45,20 @@ document.querySelectorAll("[data-nburl]").forEach(a => { if (SITE.nudgeBeatUrl) 
 // company details for search engines
 const org = document.createElement("script");
 org.type = "application/ld+json";
-org.textContent = JSON.stringify({"@context": "https://schema.org", "@type": "Organization", name: "Kinet Labs", legalName: "Kinet Labs Work", url: "https://kinetlabswork.com/",
+org.textContent = JSON.stringify({"@context": "https://schema.org", "@type": "Organization", name: "Kinet Labs", legalName: "Kinet Labs Work", url: "https://www.kinetlabswork.com/",
   email: SITE.email, telephone: SITE.phone, address: document.querySelector("form[data-contact]") ? SITE.address : undefined, sameAs: [SITE.facebook, SITE.instagram, SITE.linkedin].filter(Boolean)});
 document.head.append(org);
+
+// Nudge Beat details for search engines, tying the product site and its social pages to Kinet Labs
+if (location.pathname.replace(/\.html$|\/$/, "") === "/nudge-beat" && SITE.nudgeBeatUrl) {
+  const app = document.createElement("script");
+  app.type = "application/ld+json";
+  app.textContent = JSON.stringify({"@context": "https://schema.org", "@type": "WebApplication", name: "Nudge Beat", url: SITE.nudgeBeatUrl,
+    description: SITE.nudgeBeatAbout, applicationCategory: "MultimediaApplication", operatingSystem: "Web",
+    sameAs: [SITE.nudgeBeatLinkedin, SITE.nudgeBeatInstagram, SITE.nudgeBeatFacebook].filter(Boolean),
+    publisher: {"@type": "Organization", name: "Kinet Labs", url: "https://www.kinetlabswork.com/"}});
+  document.head.append(app);
+}
 
 // phones show the Products submenu open, so Nudge Beat is one tap away
 if (matchMedia("(max-width: 900px)").matches) document.querySelectorAll(".drop").forEach(d => {

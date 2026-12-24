@@ -3,7 +3,7 @@ import {pages} from "./pages/index.js";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 
-export const SITE_URL = "https://kinetlabswork.com";
+export const SITE_URL = "https://www.kinetlabswork.com";
 
 // "/services", "/services/" and the old "/services.html" all open the Services page
 const here = () => {

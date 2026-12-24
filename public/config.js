@@ -21,7 +21,10 @@ window.SITE = {
   nudgeBeatTagline: "Nudge Beat turns the TV screen into a prompt viewers can act on.",
   nudgeBeatAbout: "Creators add a QR code to their video, and viewers scan it to subscribe, like or comment in a few taps. It sits in the creator's video and shows what works.",
   nudgeBeatPlatforms: "Web (iOS and Android coming soon)",
-  nudgeBeatUrl: "",                     // link to the web app. Empty hides the "Open Nudge Beat" button
+  nudgeBeatUrl: "https://nudgebeat.kinetlabswork.com/",  // Nudge Beat website. Empty hides the "Open Nudge Beat" buttons
+  nudgeBeatLinkedin: "https://www.linkedin.com/showcase/nudge-beat",
+  nudgeBeatInstagram: "https://www.instagram.com/nudgebeat",
+  nudgeBeatFacebook: "https://www.facebook.com/nudgebeat",
 
   // Colours of the moving dots that form the K on the home page: [top arm, upright, bottom leg]
   // The old tricolour was ["#FFFFFF", "#FF9933", "#2EE06B"]

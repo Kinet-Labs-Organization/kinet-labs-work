@@ -6,7 +6,7 @@ Option A, with GitHub
 1. Create a new GitHub repository and upload everything in this folder (not `node_modules` or `dist`).
 2. On vercel.com choose Add New, then Project, and pick that repository.
 3. Vercel detects Vite by itself. Leave the settings as they are and press Deploy.
-4. In the project's Settings, then Domains, add kinetlabswork.com and follow the DNS steps.
+4. In the project's Settings, then Domains, add www.kinetlabswork.com (and kinetlabswork.com, redirecting to www) and follow the DNS steps.
 
 Option B, from your computer
 1. Install Node 18 or newer.
